@@ -1,0 +1,3 @@
+id,name,email,phone,status
+c1,Acme Corp,contact@acme.example,555-0100,active
+c2,Widget Co,info@widget.example,555-0200,active

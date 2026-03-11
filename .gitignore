@@ -1,0 +1,22 @@
+/.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+.vscode/
+.idea/
+# Byte-compiled / optimized / DLL files
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Local data
+*.sqlite3

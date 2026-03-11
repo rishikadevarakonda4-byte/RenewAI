@@ -1,0 +1,3 @@
+id,customer_id,product,premium,renewal_date
+p1,c1,Standard,99.99,2026-05-01
+p2,c2,Premium,199.99,2026-06-15
